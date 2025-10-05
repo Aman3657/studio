@@ -13,7 +13,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="container px-4 md:px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center justify-center py-12 md:py-24 lg:py-32 animate-fade-in">
+    <section id="home" className="container px-8 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-10 items-center justify-center py-12 md:py-24 lg:py-32 animate-fade-in">
       <div className="flex flex-col items-center md:items-start text-center md:text-left">
         <p className="max-w-[750px] text-lg text-primary sm:text-xl font-semibold">
           MERN Stack Developer
