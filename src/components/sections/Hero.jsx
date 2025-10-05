@@ -14,13 +14,13 @@ export default function Hero() {
   return (
     <section id="home" className="container px-8 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-10 items-center justify-center py-12 md:py-24 lg:py-32 animate-fade-in">
       <div className="flex flex-col items-center md:items-start text-center md:text-left">
-        <p className="text-base text-primary sm:text-lg font-semibold">
-          Wordpress Developer & Operations & Platform Intern || C++ || DSA || Javascript
-        </p>
-        <h1 className="text-4xl font-black leading-tight tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl mt-2">
+        <h1 className="text-4xl font-black leading-tight tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
           Aman Kumar Gupta
         </h1>
-        <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-4">
+        <p className="mt-4 text-lg text-primary sm:text-xl font-semibold">
+          Wordpress Developer & Operations & Platform Intern || C++ || DSA || Javascript
+        </p>
+        <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-6">
           Crafting modern, responsive web applications from front to back, with a passion for clean code and intuitive user experiences.
         </p>
         <div className="flex items-center gap-2 mt-4 text-muted-foreground">
