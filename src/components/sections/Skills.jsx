@@ -1,7 +1,7 @@
 import { Badge } from '@/components/ui/badge';
 
 export default function Skills() {
-  const skills = ['HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS', 'Next.js', 'TypeScript', 'Git', 'Vercel'];
+  const skills = ['HTML & CSS', 'Wordpress', 'Javascript', 'Bootstrap', 'Vercel', 'Team Management', 'AI Graphic Designing', 'AI Video Editing', 'AI Artist'];
 
   return (
     <section id="skills" className="container py-12 md:py-24 bg-muted/50 animate-fade-in" style={{ animationDelay: '200ms' }}>
