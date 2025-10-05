@@ -55,41 +55,33 @@ export default function Experience() {
           A summary of my professional journey so far.
         </p>
       </div>
-      <div className="relative mt-12 max-w-4xl mx-auto">
-        <div className="absolute left-1/2 -translate-x-1/2 h-full w-0.5 bg-border" aria-hidden="true"></div>
-        <div className="space-y-12">
-          {experiences.map((exp, expIndex) => (
-            <div key={expIndex} className="relative">
-              <div className="flex items-center">
-                <div className="relative w-full">
-                  <div className="md:flex items-start">
-                    <div className="md:w-1/2 md:pr-8 text-center md:text-right">
-                      <h3 className="text-xl font-bold">{exp.company}</h3>
-                      <p className="text-muted-foreground">{exp.location}</p>
-                    </div>
-                    <div className="hidden md:block absolute left-1/2 -translate-x-1/2 bg-background p-1">
-                      <div className="bg-primary text-primary-foreground rounded-full p-2 shadow-lg">
-                        <Briefcase className="h-5 w-5" />
-                      </div>
-                    </div>
-                    <div className="md:w-1/2 md:pl-8 mt-4 md:mt-0 text-center md:text-left">
-                      {exp.roles.map((role, roleIndex) => (
-                        <div key={roleIndex} className="mb-6 last:mb-0 bg-card p-6 rounded-lg shadow-md border">
-                          <h4 className="font-semibold text-lg">{role.title}</h4>
-                          <p className="text-sm text-muted-foreground mb-2">{role.date}</p>
-                          <p className="text-sm">{role.description}</p>
-                          <div className="mt-3 flex flex-wrap justify-center md:justify-start gap-2">
-                            {role.skills.map(skill => <Badge key={skill} variant="secondary">{skill}</Badge>)}
-                          </div>
-                        </div>
-                      ))}
+      <div className="relative mt-12 max-w-3xl mx-auto">
+        <div className="absolute left-6 top-6 h-full w-0.5 bg-border -translate-x-1/2" aria-hidden="true"></div>
+        {experiences.map((exp, expIndex) => (
+          <div key={expIndex} className="relative pl-12 mb-12 last:mb-0">
+             <div className="absolute left-6 top-1 -translate-x-1/2 bg-background p-1">
+                <div className="bg-primary text-primary-foreground rounded-full p-2 shadow-lg">
+                    <Briefcase className="h-5 w-5" />
+                </div>
+            </div>
+            <div className="flex flex-col">
+              <h3 className="text-xl font-bold">{exp.company}</h3>
+              <p className="text-muted-foreground">{exp.location}</p>
+              <div className="mt-4 space-y-6">
+                {exp.roles.map((role, roleIndex) => (
+                  <div key={roleIndex} className="bg-card p-6 rounded-lg shadow-md border">
+                    <h4 className="font-semibold text-lg">{role.title}</h4>
+                    <p className="text-sm text-muted-foreground mb-2">{role.date}</p>
+                    <p className="text-sm">{role.description}</p>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      {role.skills.map(skill => <Badge key={skill} variant="secondary">{skill}</Badge>)}
                     </div>
                   </div>
-                </div>
+                ))}
               </div>
             </div>
-          ))}
-        </div>
+          </div>
+        ))}
       </div>
     </section>
   );
