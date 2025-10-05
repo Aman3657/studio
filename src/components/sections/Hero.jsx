@@ -6,7 +6,7 @@ import { Github, Linkedin, MapPin } from 'lucide-react';
 export default function Hero() {
   // Using a placeholder for the profile picture for now.
   const profileImage = {
-      imageUrl: "https://i.ibb.co/Ld1D2Q5/IMG-20240319-122415.jpg",
+      imageUrl: "https://i.ibb.co/DHLQgLxc/unnamed-18.png",
       description: "A professional headshot of Aman.",
       imageHint: "professional headshot"
   };
