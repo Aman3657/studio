@@ -16,10 +16,10 @@ export default function Hero() {
     <section id="home" className="container px-8 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-10 items-center justify-center py-12 md:py-24 lg:py-32 animate-fade-in">
       <div className="flex flex-col items-center md:items-start text-center md:text-left">
         <p className="max-w-[750px] text-lg text-primary sm:text-xl font-semibold">
-          MERN Stack Developer
+          Wordpress Developer & Operations & Platform Intern || C++ || DSA || Javascript
         </p>
         <h1 className="text-4xl font-black leading-tight tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl mt-2">
-          Aman
+          Aman Kumar Gupta
         </h1>
         <p className="max-w-[600px] text-base text-muted-foreground sm:text-lg mt-4">
           Crafting modern, responsive web applications from front to back, with a passion for clean code and intuitive user experiences.
