@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { Github, Linkedin, MapPin } from 'lucide-react';
+import { Linkedin, MapPin } from 'lucide-react';
 
 export default function Hero() {
   // Using a placeholder for the profile picture for now.
@@ -36,10 +36,6 @@ export default function Hero() {
           </Button>
         </div>
         <div className="flex items-center justify-center md:justify-start gap-4 mt-6">
-          <Link href="https://github.com/aman" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <Github className="h-7 w-7 text-muted-foreground transition-colors hover:text-foreground" />
-            <span className="sr-only">GitHub</span>
-          </Link>
           <Link href="https://www.linkedin.com/in/aman-kumar-gupta-61a59b262" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <Linkedin className="h-7 w-7 text-muted-foreground transition-colors hover:text-foreground" />
             <span className="sr-only">LinkedIn</span>

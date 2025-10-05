@@ -4,7 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 
 export default function Projects() {
   const projects = [
@@ -69,11 +69,6 @@ export default function Projects() {
               <CardDescription>{project.description}</CardDescription>
             </CardContent>
             <CardFooter className="flex justify-end gap-2 bg-muted/50 p-4">
-              <Button asChild variant="outline" size="sm">
-                <Link href={project.repoUrl} target="_blank" rel="noopener noreferrer">
-                  <Github /> Code
-                </Link>
-              </Button>
               <Button asChild size="sm">
                 <Link href={project.demoUrl} target="_blank" rel="noopener noreferrer">
                   <ExternalLink /> Demo
