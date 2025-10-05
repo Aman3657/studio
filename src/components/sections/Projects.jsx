@@ -9,6 +9,14 @@ import { ExternalLink } from 'lucide-react';
 export default function Projects() {
   const projects = [
     {
+      title: 'Resume Builder By Aman',
+      description: 'Developed a dynamic, Resume Builder web application leveraging Generative AI to streamline career document creation. The application features a real-time editor.',
+      tech: ['React', 'TypeScript', 'Next.js', 'Generative AI', 'UX/UI Design', 'Tailwind CSS', 'Genkit', 'Vercel'],
+      image: PlaceHolderImages.find(img => img.id === 'project-5'),
+      demoUrl: 'https://resume-builder-by-aman.vercel.app',
+      repoUrl: '#',
+    },
+    {
       title: 'Consultancy Service website',
       description: 'This is software and blockchain consulting firm service website built on wordpress by me for my Fiverr client.',
       tech: ['Wordpress', 'Blockchain'],
