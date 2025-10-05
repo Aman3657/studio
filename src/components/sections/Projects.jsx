@@ -9,6 +9,14 @@ import { ExternalLink } from 'lucide-react';
 export default function Projects() {
   const projects = [
     {
+      title: 'Consultancy Service website',
+      description: 'This is software and blockchain consulting firm service website built on wordpress by me for my Fiverr client.',
+      tech: ['Wordpress', 'Blockchain'],
+      image: PlaceHolderImages.find(img => img.id === 'project-4'),
+      demoUrl: '#',
+      repoUrl: '#',
+    },
+    {
       title: 'To-Do App',
       description: 'A simple to-do application built with React, allowing users to add, manage, and track their tasks efficiently.',
       tech: ['React', 'JavaScript', 'CSS'],
