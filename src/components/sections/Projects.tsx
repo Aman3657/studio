@@ -1,0 +1,88 @@
+import Image from 'next/image';
+import Link from 'next/link';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { ExternalLink, Github } from 'lucide-react';
+
+export default function Projects() {
+  const projects = [
+    {
+      title: 'To-Do App',
+      description: 'A simple to-do application built with React, allowing users to add, manage, and track their tasks efficiently.',
+      tech: ['React', 'JavaScript', 'CSS'],
+      image: PlaceHolderImages.find(img => img.id === 'project-1'),
+      demoUrl: '#',
+      repoUrl: '#',
+    },
+    {
+      title: 'Simple Blog',
+      description: 'A basic blog application built with Node.js and Express, featuring post creation, and a responsive layout.',
+      tech: ['Node.js', 'Express', 'MongoDB'],
+      image: PlaceHolderImages.find(img => img.id === 'project-2'),
+      demoUrl: '#',
+      repoUrl: '#',
+    },
+    {
+      title: 'Expense Tracker',
+      description: 'An expense tracking application built with React Native for managing personal finances on the go.',
+      tech: ['React Native', 'JavaScript'],
+      image: PlaceHolderImages.find(img => img.id === 'project-3'),
+      demoUrl: '#',
+      repoUrl: '#',
+    },
+  ];
+
+  return (
+    <section id="projects" className="container py-12 md:py-24 animate-fade-in" style={{ animationDelay: '400ms' }}>
+      <div className="mx-auto flex max-w-5xl flex-col items-center text-center">
+        <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">My Projects</h2>
+        <p className="mt-4 text-muted-foreground md:text-xl/relaxed">
+          A selection of projects I've worked on.
+        </p>
+      </div>
+      <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        {projects.map((project) => (
+          <Card key={project.title} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+            {project.image && (
+              <div className="aspect-video overflow-hidden">
+                <Image
+                  src={project.image.imageUrl}
+                  alt={project.image.description}
+                  width={600}
+                  height={400}
+                  className="h-full w-full object-cover"
+                  data-ai-hint={project.image.imageHint}
+                />
+              </div>
+            )}
+            <CardHeader>
+              <CardTitle>{project.title}</CardTitle>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {project.tech.map((t) => (
+                  <Badge key={t} variant="secondary">{t}</Badge>
+                ))}
+              </div>
+            </CardHeader>
+            <CardContent className="flex-1">
+              <CardDescription>{project.description}</CardDescription>
+            </CardContent>
+            <CardFooter className="flex justify-end gap-2 bg-muted/50 p-4">
+              <Button asChild variant="outline" size="sm">
+                <Link href={project.repoUrl} target="_blank" rel="noopener noreferrer">
+                  <Github /> Code
+                </Link>
+              </Button>
+              <Button asChild size="sm">
+                <Link href={project.demoUrl} target="_blank" rel="noopener noreferrer">
+                  <ExternalLink /> Demo
+                </Link>
+              </Button>
+            </CardFooter>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+}
