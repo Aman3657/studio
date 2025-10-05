@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { Github, Linkedin } from 'lucide-react';
+import { Github, Linkedin, MapPin } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Hero() {
@@ -24,6 +24,10 @@ export default function Hero() {
         <p className="max-w-[600px] text-base text-muted-foreground sm:text-lg mt-4">
           Crafting modern, responsive web applications from front to back, with a passion for clean code and intuitive user experiences.
         </p>
+        <div className="flex items-center gap-2 mt-4 text-muted-foreground">
+            <MapPin className="h-5 w-5" />
+            <span>Varanasi, Uttar Pradesh, India</span>
+        </div>
         <div className="flex w-full items-center justify-center md:justify-start space-x-4 mt-8">
           <Button asChild size="lg">
             <Link href="#projects">View My Work</Link>
