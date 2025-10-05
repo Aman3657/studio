@@ -22,17 +22,17 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
-        <Link href="/" className="flex items-center gap-2">
-          <Code className="h-6 w-6" />
-          <span className="font-bold">Aman's Portfolio</span>
+        <Link href="/" className="flex items-center gap-2" onClick={() => isMobileMenuOpen && handleLinkClick()}>
+          <Code className="h-6 w-6 text-primary" />
+          <span className="font-bold text-lg">Aman's Portfolio</span>
         </Link>
         
-        <nav className="hidden md:flex items-center gap-6 text-sm">
+        <nav className="hidden md:flex items-center gap-8 text-sm">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="font-medium text-foreground/60 transition-colors hover:text-foreground/80"
+              className="font-medium text-foreground/70 transition-colors hover:text-foreground"
             >
               {link.name}
             </Link>
@@ -41,29 +41,31 @@ export default function Header() {
 
         <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
           <SheetTrigger asChild>
-            <Button variant="outline" size="icon" className="md:hidden">
-              <Menu className="h-5 w-5" />
+            <Button variant="ghost" size="icon" className="md:hidden">
+              <Menu className="h-6 w-6" />
               <span className="sr-only">Open navigation menu</span>
             </Button>
           </SheetTrigger>
-          <SheetContent side="right">
-            <div className="flex flex-col gap-6 p-6">
-                <Link href="/" className="flex items-center gap-2">
-                    <Code className="h-6 w-6" />
-                    <span className="font-bold">Aman's Portfolio</span>
+          <SheetContent side="right" className="w-[80vw]">
+            <div className="flex flex-col h-full">
+              <div className="p-6">
+                <Link href="/" className="flex items-center gap-2" onClick={handleLinkClick}>
+                    <Code className="h-6 w-6 text-primary" />
+                    <span className="font-bold text-lg">Aman's Portfolio</span>
                 </Link>
-                <nav className="grid gap-4">
+              </div>
+              <nav className="grid gap-2 p-6 flex-1">
                 {navLinks.map((link) => (
                     <Link
                     key={link.name}
                     href={link.href}
                     onClick={handleLinkClick}
-                    className="py-2 text-lg font-medium text-foreground/80 hover:text-foreground"
+                    className="rounded-md p-3 text-lg font-medium text-foreground/80 hover:bg-muted hover:text-foreground"
                     >
                     {link.name}
                     </Link>
                 ))}
-                </nav>
+              </nav>
             </div>
           </SheetContent>
         </Sheet>
