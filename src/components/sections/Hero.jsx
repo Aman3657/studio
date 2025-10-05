@@ -40,7 +40,7 @@ export default function Hero() {
             <Github className="h-7 w-7 text-muted-foreground transition-colors hover:text-foreground" />
             <span className="sr-only">GitHub</span>
           </Link>
-          <Link href="https://linkedin.com/in/aman" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <Link href="https://www.linkedin.com/in/aman-kumar-gupta-61a59b262" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <Linkedin className="h-7 w-7 text-muted-foreground transition-colors hover:text-foreground" />
             <span className="sr-only">LinkedIn</span>
           </Link>
