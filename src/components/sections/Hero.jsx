@@ -18,7 +18,7 @@ export default function Hero() {
           Aman Kumar Gupta
         </h1>
         <p className="mt-4 text-lg text-primary sm:text-xl font-semibold">
-          Wordpress Developer & Operations & Platform Intern || C++ || DSA || Javascript
+          Wordpress Developer Intern
         </p>
         <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-6">
           Crafting modern, responsive web applications from front to back, with a passion for clean code and intuitive user experiences.
