@@ -37,7 +37,7 @@ const experiences = [
     location: 'Remote',
     roles: [
       {
-        title: 'Freelance Wordpress Developer',
+        title: 'Self Employed (Fiverr Gigs)',
         date: '2023 - Present',
         description: 'Providing Wordpress development, customization, and bug-fixing services to clients on a freelance basis.',
         skills: ['Wordpress', 'Client Communication', 'Project Management'],
