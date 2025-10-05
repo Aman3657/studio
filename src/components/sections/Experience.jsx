@@ -3,6 +3,18 @@ import { Badge } from '@/components/ui/badge';
 
 const experiences = [
   {
+    company: 'Fiverr',
+    location: 'Remote',
+    roles: [
+      {
+        title: 'Freelance Wordpress Developer',
+        date: '2023 - Present',
+        description: 'Providing Wordpress development, customization, and bug-fixing services to clients on a freelance basis.',
+        skills: ['Wordpress', 'Client Communication', 'Project Management'],
+      },
+    ],
+  },
+  {
     company: 'JOB BINGE',
     location: 'Remote',
     roles: [
