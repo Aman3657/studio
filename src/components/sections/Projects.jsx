@@ -26,7 +26,7 @@ export default function Projects() {
     },
     {
       title: 'Employer Dashboard (Custom php)',
-      description: 'A simple to-do application built with React, allowing users to add, manage, and track their tasks efficiently.',
+      description: 'A custom dashboard for employers to manage job postings and applications, built with PHP and JavaScript.',
       tech: ['PHP', 'JavaScript', 'CSS'],
       image: PlaceHolderImages.find(img => img.id === 'project-1'),
       demoUrl: '#',
@@ -41,9 +41,9 @@ export default function Projects() {
       repoUrl: '#',
     },
     {
-      title: 'Expense Tracker',
-      description: 'An expense tracking application built with React Native for managing personal finances on the go.',
-      tech: ['React Native', 'JavaScript'],
+      title: 'Job Portal (custom Php)',
+      description: 'A comprehensive job portal connecting employers and candidates, featuring search, applications, and user dashboards.',
+      tech: ['PHP', 'MySQL', 'JavaScript', 'CSS'],
       image: PlaceHolderImages.find(img => img.id === 'project-3'),
       demoUrl: '#',
       repoUrl: '#',
