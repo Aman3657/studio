@@ -33,9 +33,9 @@ export default function Projects() {
       repoUrl: '#',
     },
     {
-      title: 'Simple Blog',
-      description: 'A basic blog application built with Node.js and Express, featuring post creation, and a responsive layout.',
-      tech: ['Node.js', 'Express', 'MongoDB'],
+      title: 'Candidate custom dashboard',
+      description: 'A custom dashboard for candidates to track their application status and manage their profile, built with PHP and MySQL.',
+      tech: ['PHP', 'JavaScript', 'MySQL'],
       image: PlaceHolderImages.find(img => img.id === 'project-2'),
       demoUrl: '#',
       repoUrl: '#',
