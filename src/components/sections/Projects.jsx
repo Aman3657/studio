@@ -27,7 +27,7 @@ export default function Projects() {
     {
       title: 'Employer Dashboard (Custom php)',
       description: 'A custom dashboard for employers to manage job postings and applications, built with PHP and JavaScript.',
-      tech: ['PHP', 'JavaScript', 'CSS'],
+      tech: ['PHP', 'JavaScript', 'CSS', 'Wordpress'],
       image: PlaceHolderImages.find(img => img.id === 'project-1'),
       demoUrl: '#',
       repoUrl: '#',
@@ -35,7 +35,7 @@ export default function Projects() {
     {
       title: 'Candidate custom dashboard',
       description: 'A custom dashboard for candidates to track their application status and manage their profile, built with PHP and MySQL.',
-      tech: ['PHP', 'JavaScript', 'MySQL'],
+      tech: ['PHP', 'JavaScript', 'MySQL', 'Wordpress'],
       image: PlaceHolderImages.find(img => img.id === 'project-2'),
       demoUrl: '#',
       repoUrl: '#',
@@ -43,7 +43,7 @@ export default function Projects() {
     {
       title: 'Job Portal (custom Php)',
       description: 'A comprehensive job portal connecting employers and candidates, featuring search, applications, and user dashboards.',
-      tech: ['PHP', 'MySQL', 'JavaScript', 'CSS'],
+      tech: ['PHP', 'MySQL', 'JavaScript', 'CSS', 'Wordpress'],
       image: PlaceHolderImages.find(img => img.id === 'project-3'),
       demoUrl: '#',
       repoUrl: '#',
