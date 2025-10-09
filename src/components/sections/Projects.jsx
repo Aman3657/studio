@@ -25,9 +25,9 @@ export default function Projects() {
       repoUrl: '#',
     },
     {
-      title: 'To-Do App',
+      title: 'Employer Dashboard (Custom php)',
       description: 'A simple to-do application built with React, allowing users to add, manage, and track their tasks efficiently.',
-      tech: ['React', 'JavaScript', 'CSS'],
+      tech: ['PHP', 'JavaScript', 'CSS'],
       image: PlaceHolderImages.find(img => img.id === 'project-1'),
       demoUrl: '#',
       repoUrl: '#',
